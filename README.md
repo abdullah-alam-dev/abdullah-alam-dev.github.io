@@ -10,6 +10,8 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/abdullah-alam-dev/abdullah-alam-dev.github.io/actions/workflows/deploy.yml"><img alt="Build, check & deploy" src="https://github.com/abdullah-alam-dev/abdullah-alam-dev.github.io/actions/workflows/deploy.yml/badge.svg"></a>
+  <a href="https://github.com/abdullah-alam-dev/abdullah-alam-dev.github.io/actions/workflows/links.yml"><img alt="Link check" src="https://github.com/abdullah-alam-dev/abdullah-alam-dev.github.io/actions/workflows/links.yml/badge.svg"></a>
   <img alt="Zero dependencies" src="https://img.shields.io/badge/dependencies-0-34d399">
   <img alt="Static" src="https://img.shields.io/badge/hosting-GitHub%20Pages-a78bfa">
 </p>
@@ -73,7 +75,7 @@ Node 18+ is the only requirement; nothing to install.
 
 ## Deploy
 
-Deployment is manual: run `npm test` (build + 208 checks) and `npm run links` (every external link must return HTTP 200), then publish the built `dist/` to the `gh-pages` branch that GitHub Pages serves. GitHub Actions workflows for automated deploy/link-checks are written but not yet enabled — pushing workflow files requires the `workflow` permission on the maintainer's `gh` login (`gh auth refresh -s workflow`).
+Deployment is automated with GitHub Actions: pushing to `main` runs `deploy.yml`, which builds the site, runs the 208 checks (`npm test`), and publishes `dist/` to the `gh-pages` branch that GitHub Pages serves. A separate `links.yml` workflow verifies every external link returns HTTP 200 on each push and weekly (Mondays).
 
 ## Updating content
 
@@ -82,7 +84,7 @@ All content lives in [`site/index.html`](site/index.html), with one clearly comm
 1. **Change a number:** edit it in `site/index.html` (card chips, trophy `data-count`, ring `data-value` + label, bar `--v` + label), then update the expected value in [`scripts/check.mjs`](scripts/check.mjs). The checks fail if the two disagree.
 2. **Add a project:** copy an `<article class="pcard …">` block, then add its repo to the link list in `scripts/check.mjs`.
 3. **Preview:** `npm test && npm run serve`.
-4. **Publish:** `git commit` and `git push` to `main`, then publish `dist/` to the `gh-pages` branch (see Deploy above). The site is live about a minute later.
+4. **Publish:** `git commit` and `git push` to `main` — GitHub Actions builds, checks, and deploys automatically (see Deploy above). The site is live about a minute later.
 
 To regenerate the social preview image, edit `scripts/og.html` and screenshot it at 1200×630 into `site/assets/og.png`.
 
