@@ -1,0 +1,14 @@
+{
+  "name": "abdullah-alam-dev.github.io",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Abdullah Alam — portfolio. Static site, zero dependencies.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node scripts/check.mjs",
+    "links": "node scripts/check-links.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Abdullah Alam — Building AI that can be verified">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05060f"/><stop offset=".6" stop-color="#140c3a"/><stop offset="1" stop-color="#05060f"/></linearGradient>
+    <linearGradient id="name" x1="0" x2="1">
+      <stop offset="0" stop-color="#a78bfa"><animate attributeName="stop-color" values="#a78bfa;#22d3ee;#f472b6;#a78bfa" dur="8s" repeatCount="indefinite"/></stop>
+      <stop offset=".5" stop-color="#22d3ee"><animate attributeName="stop-color" values="#22d3ee;#f472b6;#fbbf24;#22d3ee" dur="8s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#f472b6"><animate attributeName="stop-color" values="#f472b6;#fbbf24;#a78bfa;#f472b6" dur="8s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <radialGradient id="core"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#c4b5fd"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="900" height="300" rx="22" fill="url(#bg)"/>
+  <g fill="#fff">
+    <circle cx="60" cy="40" r="1.2"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="420" cy="30" r="1"><animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="560" cy="260" r="1.4"><animate attributeName="opacity" values=".3;1;.3" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="140" cy="270" r="1"/><circle cx="300" cy="250" r="1.2"/><circle cx="500" cy="90" r="1"/><circle cx="850" cy="40" r="1.3"/><circle cx="880" cy="270" r="1"/>
+  </g>
+  <g transform="translate(735 150)">
+    <g fill="none" stroke="#a0aaff" stroke-opacity=".22" stroke-dasharray="3 7"><circle r="62"/><circle r="100"/><circle r="130"/></g>
+    <circle r="55" fill="url(#core)"><animate attributeName="r" values="50;62;50" dur="3s" repeatCount="indefinite"/></circle>
+    <circle r="18" fill="#fff"/>
+    <g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+      <line x2="62" stroke="#a78bfa" stroke-dasharray="4 5" stroke-width="1.5"/><circle cx="62" r="10" fill="#a78bfa"/>
+      <line x2="-62" stroke="#fbbf24" stroke-dasharray="4 5" stroke-width="1.5"/><circle cx="-62" r="9" fill="#fbbf24"/></g>
+    <g><animateTransform attributeName="transform" type="rotate" from="40" to="400" dur="22s" repeatCount="indefinite"/>
+      <line x2="100" stroke="#f87171" stroke-dasharray="4 5" stroke-width="1.5"/><circle cx="100" r="9" fill="#f87171"/></g>
+    <g><animateTransform attributeName="transform" type="rotate" from="200" to="560" dur="30s" repeatCount="indefinite"/>
+      <line x2="130" stroke="#22d3ee" stroke-dasharray="4 5" stroke-width="1.5"/><circle cx="130" r="10" fill="#22d3ee"/>
+      <line x1="0" x2="-91" y2="-91" stroke="#34d399" stroke-dasharray="4 5" stroke-width="1.5"/><circle cx="-91" cy="-91" r="9" fill="#34d399"/></g>
+  </g>
+  <text x="48" y="74" fill="#c7cdf0" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17">Applied AI Engineer · AI Evaluation Engineer @ Deaimer · Faisalabad, Pakistan</text>
+  <text x="44" y="158" fill="url(#name)" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="78" font-weight="900" letter-spacing="-2">Abdullah Alam</text>
+  <text x="48" y="204" fill="#c7cdf0" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19">Building AI that can be verified — grounded answers,</text>
+  <text x="48" y="230" fill="#c7cdf0" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19">checked numbers, human-approved actions.</text>
+  <text x="48" y="270" fill="#22d3ee" font-family="Consolas,monospace" font-size="15">5 live flagships · 408 flagship tests · 235 golden eval cases · faithfulness 1.000</text>
+</svg>
